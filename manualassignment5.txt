@@ -1,0 +1,90 @@
+1. Advantages and Disadvantages of White Box Testing
+
+White Box Testing
+
+White Box Testing is a software testing technique in which the internal structure, source code, logic, and program flow of the application are tested. The tester should have knowledge of programming.
+
+Advantages
+
+
+Tests internal code thoroughly – Checks the internal logic, loops, conditions, and paths of the program.
+Finds errors early – Detects coding mistakes during the development stage, reducing future costs.
+Improves code quality – Helps developers write clean, optimized, and efficient code.
+Identifies hidden bugs – Finds errors that may not be visible through functional testing.
+Measures code coverage – Ensures most or all parts of the code are executed during testing.
+Optimizes performance – Detects unnecessary or redundant code that can be removed.
+
+Disadvantages
+
+Requires programming knowledge – Testers must understand the source code.
+Time-consuming – Writing and maintaining test cases takes significant time.
+Costly for large applications – Complex software requires extensive testing effort.
+Cannot detect missing requirements – It verifies code, not whether the correct features were implemented.
+Frequent maintenance – Test cases need updates whenever the source code changes.
+
+2. Path Coverage
+
+Definition
+
+Path Coverage is a White Box Testing technique that ensures every possible execution path in a program is tested at least once. It helps verify that all decision branches and program flows work correctly.
+
+Example
+Start
+   |
+if (A > B)
+   |
+ Yes ------> Print "A is Greater"
+   |
+ No -------> Print "B is Greater"
+   |
+ End
+
+Paths:
+
+Path 1: Start → A > B (True) → Print "A is Greater" → End
+Path 2: Start → A > B (False) → Print "B is Greater" → End
+
+Advantages
+
+Covers all execution paths.
+Detects logical errors effectively.
+Increases software reliability.
+
+Disadvantages
+
+Difficult for large and complex programs.
+Number of paths increases rapidly with more conditions.
+
+ Multiple Condition Coverage (MCC)
+
+Definition
+
+Multiple Condition Coverage (MCC) is a White Box Testing technique in which every possible combination of conditions in a decision statement is tested.
+
+Example
+if (A && B)
+{
+    System.out.println("Success");
+}
+
+Here there are two conditions (A and B).
+
+Test Case	A	B	Result
+TC1	True	True	Success
+TC2	True	False	No Output
+TC3	False	True	No Output
+TC4	False	False	No Output
+
+All 4 combinations are tested, providing complete condition coverage.
+
+Advantages
+
+Tests every possible combination of conditions.
+Detects logical and decision-making errors.
+Provides very high test coverage.
+
+Disadvantages
+
+Number of test cases grows rapidly as conditions increase.
+Time-consuming and expensive for complex applications.
+Difficult to maintain for large programs.
